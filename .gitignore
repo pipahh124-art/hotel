@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.vercel/
+.railway/
+solera.db
+solera.db-shm
+solera.db-wal
+*.sqlite
+*.sqlite3
+npm-debug.log*

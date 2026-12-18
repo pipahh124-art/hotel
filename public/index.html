@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solera Hotel | A Premium Stay</title>
+<meta name="description" content="Nikmati pengalaman menginap yang istimewa di Solera Hotel. Temukan kamar, fasilitas, dan layanan terbaik kami.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="site" class="hotel-site">
+  <header class="hotel-nav">
+    <a class="hotel-brand" href="#home" aria-label="Solera Hotel home">
+      <img src="assets/solera-emblem.png" alt="">
+      <span>SOLÉRA<small>HOTEL</small></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#home">Beranda</a><a href="#rooms">Kamar</a><a href="#amenities">Fasilitas</a><a href="#about">Tentang</a><a href="#contact">Kontak</a>
+    </nav>
+    <button class="nav-book" onclick="document.querySelector('#availability').scrollIntoView({behavior:'smooth'})">Pesan Sekarang <span>→</span></button>
+    <button class="staff-link" onclick="openStaffLogin()">Login Staf</button>
+  </header>
+
+  <section class="hotel-hero" id="home">
+    <div class="hero-shade"></div>
+    <div class="hero-content">
+      <p class="hero-kicker">WELCOME TO SOLÉRA</p>
+      <h1>Pengalaman<br><em>menginap yang</em><br>istimewa.</h1>
+      <p class="hero-description">Temukan ketenangan, pelayanan hangat, dan kemewahan dalam setiap kunjungan.</p>
+      <div class="hero-links"><a class="gold-link" href="#rooms">Jelajahi Kamar <span>→</span></a><a class="tour-link" href="#about"><span>▶</span> Kenali Soléra</a></div>
+    </div>
+    <form class="availability-bar" id="availability">
+      <label><span>Check In</span><input type="date" id="aFrom" required></label>
+      <label><span>Check Out</span><input type="date" id="aTo" required></label>
+      <label><span>Tamu</span><select id="aGuests"><option value="1">1 Tamu</option><option value="2" selected>2 Tamu</option><option value="3">3 Tamu</option><option value="4">4 Tamu</option><option value="6">6 Tamu</option></select></label>
+      <button type="submit">Cek Ketersediaan <span>→</span></button>
+    </form>
+  </section>
+
+  <section class="signature-strip" aria-label="Hotel highlights">
+    <div><i>◇</i><span>Kamar & Suite<br>Eksklusif</span></div>
+    <div><i>♧</i><span>Restoran<br>Fine Dining</span></div>
+    <div><i>✿</i><span>Spa & Wellness<br>Center</span></div>
+    <div><i>♨</i><span>Kolam Renang<br>Infinity</span></div>
+    <div><i>⌁</i><span>Layanan<br>24 Jam</span></div>
+  </section>
+
+  <section class="rooms-section" id="rooms">
+    <div class="section-heading"><span>THE SOLÉRA COLLECTION</span><h2>Temukan Kamar<br><em>yang Sempurna</em></h2><p>Pilihan ruang berkelas untuk setiap perjalanan dan cerita Anda.</p></div>
+    <div class="public-rooms" id="roomGrid"><p class="room-loading">Memuat pilihan kamar...</p></div>
+  </section>
+
+  <section class="about-section" id="about">
+    <div class="about-photo"></div>
+    <div class="about-copy"><span>THE ART OF HOSPITALITY</span><h2>Lebih dari sekadar<br>tempat menginap.</h2><p>Di Soléra, setiap detail dirancang untuk membuat Anda merasa istimewa. Nikmati suasana yang menenangkan, pelayanan tulus, dan kenyamanan yang selalu ingin Anda kenang.</p><a href="#amenities">Kenali Soléra <span>→</span></a></div>
+    <div class="years-badge"><b>10+</b><span>Tahun menghadirkan<br>kenyamanan</span></div>
+  </section>
+
+  <section class="amenities-section" id="amenities">
+    <div class="section-heading"><span>THOUGHTFUL DETAILS</span><h2>Dirancang untuk<br><em>kenyamanan Anda</em></h2></div>
+    <div class="amenities-grid">
+      <div><i>◇</i><b>Kamar Eksklusif</b><span>Ruang nyaman untuk beristirahat</span></div>
+      <div><i>♧</i><b>Fine Dining</b><span>Cita rasa pilihan dari chef kami</span></div>
+      <div><i>✿</i><b>Spa & Wellness</b><span>Waktu untuk memulihkan diri</span></div>
+      <div><i>♨</i><b>Kolam Renang</b><span>Segarkan hari dengan suasana tenang</span></div>
+      <div><i>⌘</i><b>Fitness Center</b><span>Tetap aktif selama perjalanan</span></div>
+      <div><i>♙</i><b>Concierge 24 Jam</b><span>Selalu siap membantu Anda</span></div>
+    </div>
+  </section>
+
+  <section class="testimonial-section">
+    <div class="testimonial-shade"></div>
+    <div class="testimonial-content"><span>WORDS FROM OUR GUESTS</span><h2>“Pelayanan yang hangat,<br>suasana yang begitu menenangkan.”</h2><p>Pengalaman menginap yang membuat kami ingin kembali lagi.</p><div class="guest-rating">★★★★★</div><b>Sarah & Aditya</b><small>Tamu Soléra</small></div>
+  </section>
+
+  <section class="contact-section" id="contact">
+    <div class="contact-info"><span>WE WOULD LOVE TO HEAR FROM YOU</span><h2>Rencanakan<br>kunjungan Anda.</h2><p>Tim kami siap membantu menjadikan pengalaman menginap Anda istimewa.</p><a href="tel:+6281234567890">☎ &nbsp; +62 812-3456-7890</a><a href="mailto:reservasi@solerahotel.id">✉ &nbsp; reservasi@solerahotel.id</a><p class="contact-address">⌖ &nbsp; Jl. Elegan No. 88, Jakarta</p></div>
+    <form class="contact-form" id="contactForm"><label>Nama Anda<input name="name" placeholder="Nama lengkap" required></label><label>Email<input type="email" name="email" placeholder="email@anda.com" required></label><label>Pesan<textarea id="contactMessage" name="message" rows="3" placeholder="Ceritakan kebutuhan Anda..." required></textarea></label><button type="submit">Kirim Pertanyaan <span>→</span></button></form>
+    <div class="contact-brand"><img src="assets/solera-logo.png" alt="Soléra Hotel"><span>Stay a little more special.</span></div>
+  </section>
+
+  <footer class="hotel-footer"><a class="hotel-brand" href="#home"><img src="assets/solera-emblem.png" alt=""><span>SOLÉRA<small>HOTEL</small></span></a><nav><a href="#home">Beranda</a><a href="#rooms">Kamar</a><a href="#amenities">Fasilitas</a><a href="#about">Tentang</a><a href="#contact">Kontak</a></nav><span>© 2026 Soléra Hotel. All rights reserved.</span></footer>
+</main>
+
+<div id="app" hidden></div>
+<div class="overlay" id="overlay" hidden><div class="modal" id="modal"></div></div>
+<div id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>
